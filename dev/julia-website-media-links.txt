@@ -1,0 +1,57 @@
+Julia’s website — media URL reference
+=====================================
+Source: R2 bucket (pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev)
+Last updated from client brief (development asset list).
+
+-------------------------------------------------------------------------------
+LOGOS
+-------------------------------------------------------------------------------
+
+Black cool logo
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/logos/04.png
+
+Black mouth logo
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/logos/01.png
+
+Colored mouth logo
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/logos/02.png
+
+-------------------------------------------------------------------------------
+PICTURES (photography stills)
+-------------------------------------------------------------------------------
+
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-22.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-21.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-20.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-192.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-177.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-176.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-172.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_-12.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/_.-9.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/1-26.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/1-38.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/1-59.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_0019.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_1593.JPG
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_1595.JPG
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_5820.JPG
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_5827.JPG
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_8284.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_8358.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_8502.jpg
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/IMG_9824.jpg
+
+-------------------------------------------------------------------------------
+VIDEOS
+-------------------------------------------------------------------------------
+
+A odisséia de Zia (source file: a odisséia de zia correto.mp4)
+https://pub-de89dbe7f03d494ba50977abf43dbda9.r2.dev/joojlia%20site/a%20odiss%C3%A9ia%20de%20zia%20correto.mp4
+
+-------------------------------------------------------------------------------
+Counts
+-------------------------------------------------------------------------------
+Logos:     3
+Pictures: 21
+Videos:    1
